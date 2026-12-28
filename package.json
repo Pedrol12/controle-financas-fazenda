@@ -1,0 +1,18 @@
+{
+  "name": "controle-financas-fazenda",
+  "private": true,
+  "type": "module",
+  "description": "Controle de finanças de uma fazenda: custos, vendas, caseiro e relatórios (Cloudflare Pages Functions + D1).",
+  "scripts": {
+    "dev": "node scripts/localhost.mjs",
+    "test:rapido": "node --test --test-concurrency=3 --test-timeout=300000 \"tests/*.rapido.test.mjs\"",
+    "test": "node --test --test-concurrency=3 --test-timeout=300000 \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "wrangler": "4.166.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

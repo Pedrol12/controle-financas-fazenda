@@ -1,0 +1,20 @@
+# Dependências e banco local
+node_modules/
+.wrangler/
+*.sqlite
+*.sqlite-*
+*.db
+
+# Segredos
+.dev.vars
+.env
+.env.*
+
+# Logs e saídas de teste
+*.log
+coverage/
+test-results/
+tests/saida/
+
+# Notas locais
+CLAUDE.md

@@ -1,0 +1,5 @@
+# Copie para .dev.vars (só para rodar no seu computador). Na Cloudflare, defina como segredos.
+SENHA_FAZENDA=troque-esta-senha
+SESSION_KEY=troque-por-um-texto-longo-e-aleatorio
+# Opcional: valor mensal inicial do caseiro, em centavos. Deixe vazio para começar zerado.
+CASEIRO_INICIAL_CENTAVOS=

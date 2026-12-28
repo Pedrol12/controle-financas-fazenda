@@ -1,0 +1,45 @@
+/* Cores, letra, botões e campos usados em todas as telas. */
+@font-face { font-family: "Inter"; font-weight: 100 900; font-style: normal; font-display: swap; src: url(../fonts/inter-latin.woff2) format("woff2"); }
+
+:root {
+  --fundo: #f3e8d6;
+  --cartao: #fffaf0;
+  --texto: #33261b;
+  --suave: #665442;
+  --verde: #3f5d34;
+  --barro: #9c4024;
+  --borda: #d8c6a8;
+  --raio: 10px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+body { background: var(--fundo); color: var(--texto); font-family: "Inter", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.45; }
+h1 { font-size: 1.65rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; }
+h3 { font-size: 1.1rem; }
+
+.cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio); padding: 16px; display: grid; gap: 12px; min-width: 0; }
+.botao { font: inherit; font-weight: 600; min-height: 48px; padding: 10px 18px; border-radius: var(--raio); border: 2px solid var(--verde); background: var(--verde); color: var(--cartao); cursor: pointer; }
+.botao.claro { background: var(--cartao); color: var(--verde); }
+.botao.perigo { border-color: var(--barro); background: var(--barro); }
+.botao:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid var(--texto); outline-offset: 2px; }
+
+.campo { display: grid; gap: 4px; font-weight: 600; min-width: 0; }
+input, select, textarea { font: inherit; font-weight: 400; width: 100%; min-width: 0; min-height: 48px; padding: 10px 12px; border: 1px solid var(--suave); border-radius: var(--raio); background: #fff; color: var(--texto); }
+textarea { resize: vertical; min-height: 72px; }
+fieldset { border: 0; min-width: 0; }
+legend { font-weight: 600; margin-bottom: 4px; }
+
+.opcoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.opcoes > a, .opcoes > button, .opcoes span { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 14px; border: 1px solid var(--suave); border-radius: var(--raio); background: var(--cartao); color: var(--texto); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.opcoes label { position: relative; display: flex; }
+.opcoes input { position: absolute; opacity: 0; width: 1px; height: 1px; min-height: 0; }
+.opcoes input:checked + span, .opcoes > [aria-current="true"], .opcoes > [aria-pressed="true"] { background: var(--verde); border-color: var(--verde); color: var(--cartao); }
+.opcoes input:focus-visible + span { outline: 3px solid var(--texto); outline-offset: 2px; }
+
+.aviso { padding: 10px 12px; border-radius: var(--raio); border: 2px solid var(--verde); background: var(--cartao); font-weight: 600; }
+.aviso.erro { border-color: var(--barro); color: var(--barro); }
+.venda { color: var(--verde); }
+.gasto { color: var(--barro); }
+.suave { color: var(--suave); }

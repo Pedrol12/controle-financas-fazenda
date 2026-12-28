@@ -1,0 +1,12 @@
+# Configuração do Cloudflare Pages.
+name = "controle-financas-fazenda"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "controle-financas-fazenda-db"
+database_id = "8492f517-fece-4728-a429-30c08d6ab597"
+# Nome do banco local (npm run dev): manter, senão os dados do PC parecem sumir.
+preview_database_id = "COLOCAR_DEPOIS"
+migrations_dir = "migrations"
